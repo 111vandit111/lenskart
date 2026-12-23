@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# agent-team working state
+.agent-team/
+
+# generated knowledge graph
+graphify-out/
